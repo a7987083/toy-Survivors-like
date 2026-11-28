@@ -1,0 +1,2 @@
+# V1.1 handoff
+Baseline main 4899644829bce0f400acfd993c269f7aa335b1af, CI #46160962948 success. Migration branch feat/phaser-v1.1. World in model.ts remains authoritative. main.ts owns input/HUD/audio; scene.ts adapts state to Phaser sprites with disposal. Vite bundles local assets. GitHub Actions builds, tests and captures Playwright desktop/mobile screenshots. Local DNS previously blocked dependencies; CI result and real device QA pending. No original skills modified. Next: verify CI, inspect screenshots, full-run balance and Toy device QA.

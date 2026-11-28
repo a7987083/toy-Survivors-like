@@ -3,3 +3,6 @@ dist/
 EmberWatch.html
 assets/*.png
 __pycache__/
+.test-build/
+test-results/
+playwright-report/

@@ -1,14 +1,14 @@
 name: Build Ember Watch
 on:
   push:
-    branches: [main]
+    branches: [main, 'feat/**']
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -22,10 +22,14 @@ jobs:
       - run: python assets/generate.py
       - run: npm run build
       - run: npm test
-      - run: python pack.py
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: EmberWatch-V1.1-test-evidence
+          path: test-results/
       - uses: actions/upload-artifact@v4
         with:
-          name: EmberWatch-V1.0
-          path: |
-            dist/
-            EmberWatch.html
+          name: EmberWatch-V1.1
+          path: dist/

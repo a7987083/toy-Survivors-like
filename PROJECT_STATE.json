@@ -1,1 +1,10 @@
-{"version":"1.0.0","engine":"TypeScript + Canvas","skillPack":"AI-Game-Studio V0.1.1","baseline":"previous local Ember Watch project, text files transferred via connector","githubBuild":"not yet verified","phaserMigration":"not started","deviceValidation":"not verified","skillSourcesModified":false}
+{
+  "version": "1.1.0",
+  "branch": "feat/phaser-v1.1",
+  "baseline": "4899644829bce0f400acfd993c269f7aa335b1af",
+  "engine": "Phaser 3.90.0 / TypeScript / Vite",
+  "ci": "pending",
+  "deviceValidation": "not verified",
+  "skillPack": "0.1.1",
+  "skillSourcesModified": false
+}

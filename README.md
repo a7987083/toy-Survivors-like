@@ -1,8 +1,2 @@
-# 余烬守夜人 / Ember Watch
-原创暗色像素风 2D 幸存者游戏。当前导入 TypeScript + Canvas V1.0 基线，尚未迁移 Phaser/Vite。技能库与游戏源码分离。
-
-## Build
-Node 22、Python 3。npm install，python -m pip install Pillow，python assets/generate.py，npm run build，npm test，python pack.py。
-打开 EmberWatch.html 或通过静态 HTTP 服务器运行 dist/。
-WASD/方向键移动，空格冲刺，Esc 暂停，手机拖动战场。
-GitHub CI 与实机结果须分别验证。
+# 余烬守夜人 V1.1
+Phaser 3 + TypeScript + Vite migration. Original simulation and pixel assets retained. Build: npm install; python -m pip install Pillow==11.3.0; python assets/generate.py; npm run build. Preview: npm run preview. Deploy dist/ as static site (not file://). Tests: npm test; npx playwright install chromium; npm run test:browser. V1.0 remains on main until validation. No paid API.
